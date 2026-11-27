@@ -64,7 +64,7 @@ const CHAVE_ATIVACAO = 'ativado';
  * Proteção de verdade exige um servidor validando o token e devolvendo uma
  * credencial assinada — nada disso pode morar no aparelho.
  */
-const TOKEN_ATIVACAO = 'MF7K-9X2P-JMFT';
+const TOKEN_ATIVACAO = 'MF7K-FJM-JMFT';
 
 /**
  * Qual veículo está ativo e como os dois estão configurados.
